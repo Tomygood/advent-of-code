@@ -208,9 +208,9 @@ Optimized versions of my solutions for the following puzzles can be found as ``.
 
 ## “Inaccurate” 2025 times
 
-## Disclaimer
+## Disclaimer (2025)
 
-Any solution and code that you will find in this repositery has been written entirely by hand, usually on the very morning the puzzle was released. This means no AI chatbot, no Copilot inline suggestions… I firmly believe that using these kinds of tools is of great use in programming in general, but that they go against the spirit of algorithmic puzzle solving. This does not mean that I believe that any solution you have designed using LLMs is worth less than what people have done without the use of AI; I just think that they do not have their place in competitive puzzle solving like Advent of Code :3
+Any solution and code that you will find in this repository has been written entirely by hand, usually on the very morning the puzzle was released. This means no AI chatbot, no Copilot inline suggestions… I firmly believe that using these kinds of tools is of great use in programming in general, but that they go against the spirit of algorithmic puzzle solving. This does not mean that I believe that any solution you have designed using LLMs is worth less than what people have done without the use of AI; I just think that they do not have their place in competitive puzzle solving like Advent of Code :3
 
 
 ![33](https://cdn.discordapp.com/emojis/1282954778284130344.webp?size=64)
