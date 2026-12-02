@@ -20,6 +20,9 @@ func part2() {
 	ma, mb, mc := int(^uint(0)>>1), int(^uint(0)>>1), int(^uint(0)>>1)
 
 	for k, v := range occ {
+		if k == "" {
+			continue
+		}
 		if v < ma {
 			if v < mb {
 				a = b

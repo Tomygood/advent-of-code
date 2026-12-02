@@ -22,7 +22,7 @@ func Occurences(L []string) map[string]int {
 
 func part1() {
 
-	lines := strings.Split(inputDay, "\n")
+	lines := strings.Split(inputDay, "\r\n")
 	var res []string
 	for _, line := range lines {
 		res = append(res, line)
