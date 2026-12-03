@@ -206,7 +206,8 @@ Optimized versions of my solutions for the following puzzles can be found as ``.
 - <u>day 3</u>: Started at **6:25** (hadn’t fully commited yet)
 - <u>day 15</u>: Started at **6:16** (alarm somehow didn’t go off — the panic was real)
 
-## “Inaccurate” 2025 times
+## “Inaccurate” 2026 times
+- <u>day 2</u>: I modified the alarm timing but didn’t turn it on, woke up naturally 15 minutes late and started at about **6:25** and did the whole day without my glasses (terrible idea)
 
 ## Disclaimer (2025)
 
