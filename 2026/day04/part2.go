@@ -4,7 +4,6 @@ import (
 	_ "embed"
 	"fmt"
 	"math"
-	"strings"
 
 	"github.com/Tomygood/advent-of-code/utils"
 )
@@ -18,39 +17,25 @@ func part2() {
 	}
 
 	res := 0
+	m := len(code)
 
-	for size := 1; size < len(code); size++ {
-		numBlocks := int(math.Ceil(float64(len(code)) / float64(size)))
-		blocks := []string{}
+	for size := 1; size <= len(code); size++ {
+		numBlocks := int(math.Ceil(float64(m) / float64(size)))
+		elv_block := make([]byte, size)
 
-		for i := range numBlocks {
-			start := i * size
-			end := (i + 1) * size
-
-			padding := ""
-			if end > len(code) {
-				end = len(code)
-				padding = strings.Repeat("?", end-len(code))
-			}
-
-			block := code[start:end] + padding
-			blocks = append(blocks, block)
-		}
-
-		elv_block := strings.Repeat("?", size)
 		flag := true
 
-		for _, b := range blocks {
-			for i := range b {
-				if b[i] != '?' {
-					if elv_block[i] != '?' && b[i] != elv_block[i] {
+		for n := range numBlocks {
+			for i := range size {
+				if n*size+i >= m {
+					break
+				}
+				if code[n*size+i] != '?' {
+					if elv_block[i] != byte(0) && code[n*size+i] != elv_block[i] {
 						flag = false
 						break
 					} else {
-						old_elv := []rune(elv_block)
-						block_slice := []rune(b)
-						old_elv[i] = block_slice[i]
-						elv_block = string(old_elv)
+						elv_block[i] = code[n*size+i]
 					}
 				}
 			}

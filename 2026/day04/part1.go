@@ -3,22 +3,47 @@ package main
 import (
 	_ "embed"
 	"fmt"
+	"math"
 
 	"github.com/Tomygood/advent-of-code/utils"
 )
 
-func checkCode(inst []int, code string) bool {
-	l := []rune{'r', 'o', 'y', 'g', 'b', 'v'}
+func findBarCode(code string) int {
+	res := 0
 
-	a := 0
-	for _, c := range code {
-		if c != '?' && l[inst[a]] != c {
-			return false
+	for size := 1; size <= len(code); size++ {
+		numBlocks := int(math.Ceil(float64(len(code)) / float64(size)))
+		elv_block := make([]byte, size)
+
+		flag := true
+
+		for n := range numBlocks {
+			for i := range size {
+				if n*size+i >= len(code) {
+					break
+				}
+				if code[n*size+i] != '?' {
+					if elv_block[i] != byte(0) && code[n*size+i] != elv_block[i] {
+						flag = false
+						break
+					} else {
+						elv_block[i] = code[n*size+i]
+					}
+				}
+			}
+			if !flag {
+				break
+			}
 		}
-		a = (a + 1) % len(inst)
+
+		if flag {
+			res = size
+			break
+		}
+
 	}
 
-	return true
+	return res
 }
 
 func part1() {
@@ -27,24 +52,7 @@ func part1() {
 	res := 0
 
 	for _, code := range lines {
-		testing := []int{0}
-
-		for !checkCode(testing, code) {
-
-			testing[len(testing)-1] += 1
-			curr := len(testing) - 1
-			for testing[curr] == 6 {
-				testing[curr] = 0
-				if curr == 0 {
-					testing = append(testing, 0)
-				} else {
-					testing[curr-1] += 1
-					curr = curr - 1
-				}
-			}
-
-		}
-		res += len(testing)
+		res += findBarCode(code)
 	}
 
 	fmt.Println(res)
