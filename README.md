@@ -207,8 +207,8 @@ Optimized versions of my solutions for the following puzzles can be found as ``.
 - <u>day 15</u>: Started at **6:16** (alarm somehow didn’t go off — the panic was real)
 
 ## “Inaccurate” 2026 times
-- <u>day 2</u>: I modified the alarm timing but didn’t turn it on, woke up naturally 15 minutes late and started at about **6:25** and did the whole day without my glasses (terrible idea)
-
+- <u>day 2</u>: I changed the alarm settings but didn’t turn it on, woke up naturally 15 minutes late and started at about **6:25** and did the whole day without my glasses (terrible idea)
+- <u>day 10</u>: Alarm shenanigans once more, this time I was smart enough to put on my glasses but started at about **6:40**
 ## Disclaimer (2025)
 
 Any solution and code that you will find in this repository has been written entirely by hand, usually on the very morning the puzzle was released. This means no AI chatbot, no Copilot inline suggestions… I firmly believe that using these kinds of tools is of great use in programming in general, but that they go against the spirit of algorithmic puzzle solving. This does not mean that I believe that any solution you have designed using LLMs is worth less than what people have done without the use of AI; I just think that they do not have their place in competitive puzzle solving like Advent of Code :3
