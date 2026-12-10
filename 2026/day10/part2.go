@@ -154,8 +154,9 @@ func part2() {
 	res := 1
 
 	for _, maze := range mazes {
-		a := answer2(maze)
-		res *= a
+		if maze != "" {
+			res *= answer2(maze)
+		}
 	}
 
 	fmt.Println(res)
